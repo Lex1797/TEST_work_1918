@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+server/bin
+server/obj
+server/publish
+server.Tests/bin
+server.Tests/obj
+*.log

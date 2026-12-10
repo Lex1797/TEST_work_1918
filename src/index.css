@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Golos Text', sans-serif;
+  color: oklch(0.25 0.025 255);
+  background: oklch(0.975 0.005 250);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --page: oklch(0.975 0.005 250);
+  --surface: oklch(0.995 0.002 250);
+  --ink: oklch(0.25 0.025 255);
+  --muted: oklch(0.5 0.02 255);
+  --line: oklch(0.89 0.012 250);
+  --line-strong: oklch(0.79 0.025 250);
+  --blue: oklch(0.52 0.21 263);
+  --blue-dark: oklch(0.43 0.18 263);
+  --blue-soft: oklch(0.95 0.025 263);
+  --error: oklch(0.52 0.19 25);
+  --error-soft: oklch(0.95 0.025 25);
+  --radius-panel: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid color-mix(in oklch, var(--blue) 38%, transparent);
+  outline-offset: 3px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+code {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+::selection {
+  background: var(--blue-soft);
+  color: var(--blue-dark);
+}
